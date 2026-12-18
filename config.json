@@ -1,0 +1,165 @@
+{
+  "timezone_offset_hours": 11,
+  "window_days": 7,
+  "bom": {
+    "ftp_host": "ftp.bom.gov.au",
+    "ftp_dir": "/anon/gen/fwo/",
+    "precis_product": "IDV10753",
+    "town_product": "IDV10752"
+  },
+  "thresholds": {
+    "heat_c": {
+      "caution": 35,
+      "high_alert": 38
+    },
+    "race_day_rain_mm": {
+      "caution": 10,
+      "high_alert": 25
+    },
+    "seven_day_rain_mm": {
+      "caution": 25,
+      "high_alert": 50
+    },
+    "wind_kmh": {
+      "caution": 40,
+      "high_alert": 55
+    }
+  },
+  "venues": {
+    "Alexandra": {
+      "precis": "VIC_PT034",
+      "wind": "VIC_PT066"
+    },
+    "Ballarat": {
+      "precis": "VIC_PT005",
+      "wind": "VIC_PT005"
+    },
+    "Bendigo": {
+      "precis": "VIC_PT008",
+      "wind": "VIC_PT008"
+    },
+    "Caulfield": {
+      "precis": "VIC_PT044",
+      "wind": "VIC_PT042"
+    },
+    "Colac": {
+      "precis": "VIC_PT014",
+      "wind": "VIC_PT014"
+    },
+    "Cranbourne": {
+      "precis": "VIC_PT017",
+      "wind": "VIC_PT023"
+    },
+    "Drouin": {
+      "precis": "VIC_PT204",
+      "wind": "VIC_PT144"
+    },
+    "Echuca": {
+      "precis": "VIC_PT019",
+      "wind": "VIC_PT019"
+    },
+    "Flemington": {
+      "precis": "VIC_PT042",
+      "wind": "VIC_PT042"
+    },
+    "Geelong": {
+      "precis": "VIC_PT025",
+      "wind": "VIC_PT042"
+    },
+    "Hamilton": {
+      "precis": "VIC_PT027",
+      "wind": "VIC_PT027"
+    },
+    "Horsham": {
+      "precis": "VIC_PT029",
+      "wind": "VIC_PT029"
+    },
+    "Kerang": {
+      "precis": "VIC_PT031",
+      "wind": "VIC_PT071"
+    },
+    "Kyneton": {
+      "precis": "VIC_PT140",
+      "wind": "VIC_PT008"
+    },
+    "Mildura": {
+      "precis": "VIC_PT043",
+      "wind": "VIC_PT043"
+    },
+    "Moe": {
+      "precis": "VIC_PT163",
+      "wind": "VIC_PT036"
+    },
+    "Moonee Valley": {
+      "precis": "VIC_PT042",
+      "wind": "VIC_PT042"
+    },
+    "Mornington": {
+      "precis": "VIC_PT110",
+      "wind": "VIC_PT023"
+    },
+    "Nhill": {
+      "precis": "VIC_PT051",
+      "wind": "VIC_PT029"
+    },
+    "Pakenham": {
+      "precis": "VIC_PT144",
+      "wind": "VIC_PT144"
+    },
+    "Sale": {
+      "precis": "VIC_PT064",
+      "wind": "VIC_PT064"
+    },
+    "Sandown": {
+      "precis": "VIC_PT203",
+      "wind": "VIC_PT042"
+    },
+    "Seymour": {
+      "precis": "VIC_PT066",
+      "wind": "VIC_PT066"
+    },
+    "Stawell": {
+      "precis": "VIC_PT069",
+      "wind": "VIC_PT029"
+    },
+    "Stony Creek": {
+      "precis": "VIC_PT141",
+      "wind": "VIC_PT081"
+    },
+    "Swan Hill": {
+      "precis": "VIC_PT071",
+      "wind": "VIC_PT071"
+    },
+    "Terang": {
+      "precis": "VIC_PT045",
+      "wind": "VIC_PT077"
+    },
+    "Wangaratta": {
+      "precis": "VIC_PT075",
+      "wind": "VIC_PT075"
+    },
+    "Warrnambool": {
+      "precis": "VIC_PT077",
+      "wind": "VIC_PT077"
+    },
+    "Werribee": {
+      "precis": "VIC_PT037",
+      "wind": "VIC_PT042"
+    },
+    "Woolamai": {
+      "precis": "VIC_PT081",
+      "wind": "VIC_PT081"
+    },
+    "Yarra Valley": {
+      "precis": "VIC_PT082",
+      "wind": "VIC_PT047"
+    }
+  },
+  "email": {
+    "sender_mailbox": "TBC: shared RV mailbox",
+    "to": [
+      "TBC: distribution list"
+    ],
+    "page_url": "TBC: internal page URL"
+  }
+}

@@ -1,0 +1,20 @@
+# Daily run. In Bitbucket: Repository settings > Pipelines > Schedules > "weather-watch-daily",
+# daily at 06:00 Australia/Melbourne. Secured variables: GRAPH_TENANT_ID, GRAPH_CLIENT_ID, GRAPH_CLIENT_SECRET.
+image: python:3.12-slim
+
+pipelines:
+  default:
+    - step:
+        name: Tests
+        script:
+          - pip install -q pytest
+          - python -m pytest -q tests
+  custom:
+    weather-watch-daily:
+      - step:
+          name: Fetch BoM, build page and email, send
+          script:
+            - python -m weather_watch --send
+            # Publish out/index.html to the internal site here (SharePoint via Graph, or Azure Static Web Apps).
+          artifacts:
+            - out/**
